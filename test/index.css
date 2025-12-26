@@ -1,0 +1,42 @@
+.first{
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 10px;
+    padding: 5px 10px;
+}
+
+
+.btn{
+    border-radius: 30px;
+    border: 1px solid #2222;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.username{
+    width: 200px;
+    display: block;
+    margin-right: auto;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+}
+
+.mail{
+    width: 200px;
+    display: block;
+    margin-right: auto;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+}
+
+.password{
+    width: 200px;
+    display: block;
+    margin-right: auto;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+}
+
